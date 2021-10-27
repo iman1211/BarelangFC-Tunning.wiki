@@ -5,7 +5,7 @@
 ### The first thing to do is to open a terminal on ubuntu
 
 ```
-Ctrl+Alt+T
+Ctrl+Alt+t
 ```
 ```
 cd Player
@@ -42,14 +42,14 @@ Be like this;
 ```
 9.function open(ttyname, ttybaud)
 10.   if (not ttyname) then
-11.      --local ttys = unix.readdir("/dev");
-12.      --for i=1,#ttys do
-13.	-- if (string.find(ttys[i], "tty.usb") or
-14.	  --string.find(ttys[i], "ttyUSB")) then
+11.      
+12.      
+13.	
+14.	 
 15.	    ttyname = "/dev/CM730";
-16.	    --break;
-17.	   --end
-18.    -- end
+16.	   
+17.	   
+18.    
 19.   end
 20.   assert(ttyname, "Dynamixel tty not found");
 ```
@@ -72,20 +72,20 @@ Turn ON servo switch
 ```
 lua run_setup.lua 
 ```
-```
-press 8
-```
+
+`  press 8  `
+
 
 
 To adjust the front and back balance on the robot. simply press;
-```
-press - for back
-and + for front  
-```
-press 0 to save
-```
-Ctrl+C in terminal to turn off the robot and turn off servo switch
-```
+
+`  press (-) for back
+and (+) for front  `
+ 
+`  press (0) to save  `
+
+  `Ctrl+C in terminal to turn off the robot and turn off servo switch  `
+
 ### How to set the robot legs
 ```
 clear
@@ -97,5 +97,5 @@ cd Config
 cd Kick
 ```
 ```
-cd Config_OP_Kick.lua
+xdg-open Config_OP_Kick.lua
 ```
