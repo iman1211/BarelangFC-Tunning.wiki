@@ -21,9 +21,11 @@ After that, write again;
 ```
 make setup_op
 ```
-*after that we get out of the `Lib` folder. After that go into the `Player` Folder.
+*after that we get out of the `Lib` folder.by writing 
+ `cd ..`
 
-*after that we go back into the `Lib` folder but what is in the `Player` folder.
+*after that we go back into the `Lib` folder but what is in the `Player` folder.by writing
+`cd Player`
 
 *if you have entered into the Lib folder, then we enter the file ; `Dynamixel.lua` by entering writing;
 
@@ -33,10 +35,44 @@ xdg-open Dynamixel.lua
 
 After we have entered the Dynamixel file then we change the program a little in it.
 
-first, we pay attention to the program on line `11` to `18`, we give comments or marks, so that the program does not run. by putting a ` -- ` in front of the sentence. except on line `15`
+Then pay attention to line `9` to `20`.
 
-Then on line `15` which was not commented earlier. We look at the sentence `ttyname /dev/` then we change it or we add it to ` ttyname /dev/CM730"; `
+Then we change the program.                                                                
 
+ which was originally like this;
+
+```
+9. function open(ttyname, ttybaud)
+10. if (not ttyname) then
+11.    local ttys = unix.readdir("/dev");
+12.     for i=1,#ttys do
+13.	 if (string.find(ttys[i], "tty.usb") or
+14.	  string.find(ttys[i], "ttyUSB")) then
+15.	    ttyname = "/dev/ ..ttys[i];
+16.	    break;
+17.	     end
+18.      end
+19.   end
+20.   assert(ttyname, "Dynamixel tty not found");
+   
+   ```
+
+Be like this;
+
+```
+function open(ttyname, ttybaud)
+   if (not ttyname) then
+      --local ttys = unix.readdir("/dev");
+      --for i=1,#ttys do
+	-- if (string.find(ttys[i], "tty.usb") or
+	  --string.find(ttys[i], "ttyUSB")) then
+	    ttyname = "/dev/CM730";
+	    --break;
+	 --end
+     -- end
+   end
+   assert(ttyname, "Dynamixel tty not found");
+```
 
 
 
