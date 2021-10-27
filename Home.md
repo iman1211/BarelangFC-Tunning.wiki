@@ -46,19 +46,19 @@ Be like this;
 ```
 9.function open(ttyname, ttybaud)
 10.   if (not ttyname) then
-11.      
-12.      
-13.	
-14.	 
-15.	    ttyname = "/dev/CM730";
+11.       ttyname = "/dev/CM730";
+12.      end
+13.	assert(ttyname, "Dynamixel tty not found");
+14
+15.	   
 16.	   
 17.	   
 18.    
-19.   end
-20.   assert(ttyname, "Dynamixel tty not found");
+19.   
+20.   
 ```
 ```
-Press Ctrl+S. then Exit in program
+Press Ctrl+s. then Exit in program
 ```
 ```
 cd ..
@@ -88,7 +88,7 @@ and (+) for front  `
  
 `  press (0) to save  `
 
-  `Ctrl+C in terminal to turn off the robot and turn off servo switch  `
+  `Ctrl+c in terminal to turn off the robot and turn off servo switch  `
 
 ### How to set the robot legs
 ```
