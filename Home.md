@@ -1,6 +1,6 @@
 # Welcome to the BarelangFC-Tunning wiki!
 ***
-## Now that you have the development computer and robot (or simulated environment), we will try to tell the robot tunning
+## Now that you have a computer and a development robot (or simulation environment), we will try to tell you how to tunning the robot
 
 ### The first thing to do is to open a terminal on ubuntu
 
@@ -8,9 +8,14 @@
 Ctrl+Alt+t
 ```
 ```
+cd <open robot folder>
+```
+```
 cd Player
 ```
-
+```
+cd Lib
+```
 If you have entered into the Lib folder, then we enter the file ; `Dynamixel.lua` by entering writing;
 
 ```
@@ -20,7 +25,6 @@ xdg-open Dynamixel.lua
 Then we change the program.                                                                
 
  Which was originally like this;
-
 ```
 9. function open(ttyname, ttybaud)
 10. if (not ttyname) then
