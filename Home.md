@@ -103,3 +103,13 @@ cd Kick
 ```
 xdg-open Config_OP_Kick.lua
 ```
+### How to set up a robot's footsteps
+```
+cd ..
+```
+```
+cd Walk
+```
+```
+xdg-open Config_OP_Walk.lua
+```
